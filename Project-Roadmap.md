@@ -1,4 +1,4 @@
-Idle-Matic Development Roadmap#
+# Idle-Matic Development Roadmap
 Priority Pieces
 Create pages/ “environment” for Mining
 Code the RNG
