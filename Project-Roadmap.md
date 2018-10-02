@@ -10,7 +10,7 @@
   + More mineshafts  
   + Speed boost  
   + Better drops  
-  + More frequent special items and second, exclus  +e path of better quality special
+  + More frequent special items and second, exclusive path of better quality special
   + Auto-sell  
 * Alien tech integration  
 * Superhero boost  
