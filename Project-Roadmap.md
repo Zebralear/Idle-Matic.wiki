@@ -40,8 +40,7 @@
 ### Secondary Priorities (Challenging Features)
 1. **Create pages/ “environment” for Superhero**
 * Costs  
-* Upgrades  
-  + Selling Automation  
+* Upgrades    
 * Save feature  
 * RNG for special drops  
 * Special drop outcomes  
@@ -51,7 +50,8 @@
 * Save feature  
 * Starting point  
 * Producible resources  
-* Unlock tree  
+* Unlock tree
+  + Selling Automation  
 * factory building map  
 * Costs of machinery  
   + Purchase cost  
@@ -70,7 +70,6 @@
 1. Tutorial  
 2. Sarcastic comments  
 3. Easter Eggs  
-
 
 
 
