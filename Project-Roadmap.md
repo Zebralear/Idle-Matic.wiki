@@ -1,11 +1,11 @@
 # Idle-Matic Development Roadmap
 ### Priority Pieces
 1. **Create pages/ “environment” for Mining
-     a. Code the RNG
-     b. Special drops
-     c. Standard drops
-     d. Saving feature
-     e. Sell Prices
+     a. Code the RNG  
+     b. Special drops  
+     c. Standard drops  
+     d. Saving feature  
+     e. Sell Prices  
      f. Upgrades
      g. More mineshafts.
      h. Speed boost.
